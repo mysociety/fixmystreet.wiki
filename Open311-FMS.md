@@ -1,4 +1,3 @@
-
 **NB**: this page is currently a work in progress.
 
 There will be a blog post along short to explain the full context for this but the brief version is that while Open311 does a lot of the things that FixMyStreet requires it's lacking in a few places. This is a proposal to fill those holes.
