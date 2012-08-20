@@ -1,13 +1,28 @@
 
 **NB**: this page is currently a work in progress.
 
-There will be a blog post along short to explain the full context for this but the brief version is that while Open311 does a lot of the things that FixMyStreet requires it's lacking in a few places. This is a proposal to fill those holes.
+There will be a blog post along shortly to explain the full context for this but the brief version is that while Open311 does a lot of the things that FixMyStreet requires it's lacking in a few places. This is a proposal to fill those holes.
 
-This details two additional methods to be added to [Open311](http://wiki.open311.org/GeoReport_v2): 
-* GET Service Request Updates
-* POST Service Request Update
+This page should be read in conjuction with the [Open311 specification](http://wiki.open311.org/GeoReport_v2).
 
-It also adds the stricture that all POSTs should be over HTTPS.
+The changes to Open311 in this document are as follows:
+
+* All POSTs should be over HTTPS
+* Add a GET Service Request Updates
+* Add a POST Service Request Update
+
+# POSTs over HTTPS
+
+Because the POST requests usually pass at least some sensitive user
+details such as email address of phone number these should use HTTPS in
+order to protect users data.
+
+This means that the following methods should now always use HTTPS:
+
+* POST Service Request
+
+This is not required for GET requests as it is assumed that the
+information contained in those is public information.
 
 # Get Service Request Updates
 
@@ -22,7 +37,7 @@ It also adds the stricture that all POSTs should be over HTTPS.
 </tr>
 <tr>
 <th scope="row">Sample URL</th>
-<td>http://api.city.gov/dev/v2/servicerequestupdates?start_date=2010-05-24T00:00:00Z&amp;end_date=2010-06-24T00:00:00Z&amp;jurisdiction_id=city.gov</td>
+<td>http://api.city.gov/dev/v2.1/servicerequestupdates?start_date=2010-05-24T00:00:00Z&amp;end_date=2010-06-24T00:00:00Z&amp;jurisdiction_id=city.gov</td>
 </tr>
 <tr>
 <th scope="row">Formats</th>
@@ -293,7 +308,18 @@ The numbers represent the HTTP status code returned for each error type:
 <tr>
 <td class="field"><dl><dt>update_id</dt></dl></td>
 <td>The ID of the service request update.</td>
-<td></td>
+<td>This should not be returned if token is returned</td>
+</tr>
+<tr>
+<td class="field"><dl><dt>token</dt></dl></td>
+<td>If returned use this to call GET update_id from a token.</td>
+<td>This should not be returned if service_request_id is returned</td>
+</tr>
+<tr>
+<td class="field"><dl><dt>account_id</dt></dl></td>
+<td>The unique ID for the user account of the person submitting the
+request</td>
+<td>May not be returned</td>
 </tr>
 <table>
 
@@ -301,9 +327,8 @@ The numbers represent the HTTP status code returned for each error type:
 
 The numbers represent the HTTP status code returned for each error type:
 
-* 404 - jurisdiction_id not found ( specify in error message )
-* 404 - service_request_id not found ( specify in error message )
-* 400 - jurisdiction_id was not provided
+* 404 - jurisdiction_id or service_request_id not found (specified in error message)
+* 400 - Required argument was not provided (specified in error message)
 * 400 - General service error
 
 ### Example Request
@@ -314,11 +339,106 @@ The numbers represent the HTTP status code returned for each error type:
 
     api_key=xyz&jurisdiction_id=city.gov&update_id=13456&service_request_id=1934&status=OPEN&description=The+pothole+has+got+much+larger&updated_datetime=2010-04-14T10:33:11-01:00&email=user%40example.com&last_name=User&first_name=A
 
-### Example Reponse
+### Example Response
 
     <?xml version="1.0" encoding="utf-8"?>
     <service_request_updates>
         <request_update>
             <update_id>392732</update_id>
+        </request_update>
+    </service_request_updates>
+
+### GET update_id from a token
+
+<table class="method-table">
+<tr>
+<th scope="row"> Conditional</th>
+<td> Yes - <span style="font-weight&nbsp;: bold; color: red">This call is only necessary if the response from <i>POST Service Request Update</i> contains a token</span></td>
+</tr>
+<tr>
+<th scope="row">Purpose</th>
+<td> Get the update_id from a temporary token. This is unnecessary if the response from creating a service request update does not contain a token.</td>
+</tr>
+<tr>
+<th scope="row">URL</th>
+<td>https://[API endpoint]/update_tokens/[token id].[format]</td>
+</tr>
+<tr>
+<th scope="row">Sample URL</th>
+<td>https://api.city.gov/dev/v2.1/update_tokens/123456.xml?jurisdiction_id=city.gov</td>
+</tr>
+<tr>
+<th scope="row">Formats</th>
+<td>XML (JSON available if denoted by <a href="/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
+</tr>
+<tr>
+<th scope="row">HTTP Method</th>
+<td>GET</td>
+</tr>
+<tr>
+<th scope="row">Requires API Key</th>
+<td>No</td>
+</tr>
+</table>
+
+### Required arguments
+
+<table class="spec-table arguments-table">
+<tr>
+<th>Field Name</th>
+<th class="spec-description">Description</th>
+<th class="spec-requirements"> Notes &amp; Requirements</th>
+</tr>
+<tr>
+<td class="field"><dl><dt>jurisdiction_id</dt></dl></td>
+<td></td>
+<td><span style="color: red">This is only required if the endpoint serves multiple jurisdictions</span></td>
+</tr>
+<td class="field"><dl><dt>token</dt></dl></td>
+<td></td>
+<td>This is obtained from the POST Service Request Update method</td>
+</tr>
+</table>
+
+### Response
+
+<table class="spec-table">
+<tr>
+<th>Field Name</th>
+<th class="spec-description">Description</th>
+<th class="spec-requirements"> Notes &amp; Requirements</th>
+</tr>
+<tr>
+<th colspan="3" align="left" class="response-container">service_request_updates ⇊</th>
+</tr>
+<tr>
+<th colspan="3" align="left" class="response-container">request_update ↴</th>
+</tr>
+<tr>
+<td class="field"><dl><dt>update_id</dt></dl></td>
+<td>The ID of the service request update.</td>
+<td></td>
+</tr>
+<tr>
+<td class="field"><dl><dt>token</dt></dl></td>
+<td>The token used to make this call</td>
+<td></td>
+</tr>
+
+### Possible Errors
+
+The numbers represent the HTTP status code returned for each error type:
+
+* 404 - jurisdiction_id or token not found (specified in error message)
+* 400 - jurisdiction_id or token was not provided (specified in error message)
+* 400 - General service error
+
+### Example Response
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <service_request_updates>
+        <request_update>
+            <update_id>392732</update_id>
+            <token>10393383</update_id>
         </request_update>
     </service_request_updates>
