@@ -317,11 +317,10 @@ The numbers represent the HTTP status code returned for each error type:
 </tr>
 <tr>
 <td class="field"><dl><dt>account_id</dt></dl></td>
-<td>The unique ID for the user account of the person submitting the
-request</td>
+<td>The unique ID for the user account of the person submitting the request</td>
 <td>May not be returned</td>
 </tr>
-<table>
+</table>
 
 ### Possible Errors
 
