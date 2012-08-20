@@ -1,3 +1,4 @@
+
 **NB**: this page is currently a work in progress.
 
 There will be a blog post along short to explain the full context for this but the brief version is that while Open311 does a lot of the things that FixMyStreet requires it's lacking in a few places. This is a proposal to fill those holes.
@@ -25,7 +26,7 @@ It also adds the stricture that all POSTs should be over HTTPS.
 </tr>
 <tr>
 <th scope="row">Formats</th>
-<td>XML (JSON available if denoted by <a href="/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
+<td>XML (JSON available if denoted by <a href="http://wiki.open311.org/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
 </tr>
 <tr>
 <th scope="row">HTTP Method</th>
@@ -50,6 +51,72 @@ It also adds the stricture that all POSTs should be over HTTPS.
 <td class="field"><dl><dt>jurisdiction_id</dt></dl></td>
 <td></td>
 <td><span style="color: red">This is only required if the endpoint serves multiple jurisdictions</span></td>
+</tr>
+</table>
+
+### Optional arguments
+
+<table class="spec-table arguments-table">
+<tr>
+<th>Field Name</th>
+<th class="spec-description">Description</th>
+<th class="spec-requirements"> Notes &amp; Requirements</th>
+</tr>
+<tr>
+<td class="field"><dl><dt>start_date</dt></dl></td>
+<td>Earliest update to include in returned results</td>
+<td>In W3 format</td>
+</tr>
+<tr>
+<td class="field"><dl><dt>end_date</dt></dl></td>
+<td>Latest update to include in returned results</td>
+<td>In W3 format</td>
+</tr>
+</table>
+
+### Response
+
+<table class="spec-table">
+<tr>
+<th>Field Name</th>
+<th class="spec-description">Description</th>
+<th class="spec-requirements"> Notes &amp; Requirements</th>
+</tr>
+<tr>
+<th colspan="3" align="left" class="response-container">service_request_updates ⇊</th>
+</tr>
+<tr>
+<th colspan="3" align="left" class="response-container">request_update ↴</th>
+</tr>
+<tr>
+<td class="field"><dl><dt> update_id</dt></dl></td>
+<td>The ID of the service request update.</td>
+<td></td>
+</tr>
+<tr>
+<td class="field"><dl><dt> service_request_id</dt></dl></td>
+<td>The ID of the service request that the update is for.</td>
+<td></td>
+</tr>
+<tr>
+<td class="field"><dl><dt> status</dt></dl></td>
+<td>The status of the service request after the update.</td>
+<td>Possible values: OPEN, CLOSED</td>
+</tr>
+<tr>
+<td class="field"><dl><dt>updated_datetime</dt></dl></td>
+<td>The datetime of the update.</td>
+<td>In W3 format</td>
+</tr>
+<tr>
+<td class="field"><dl><dt>description</dt></dl></td>
+<td>The text of the update.</td>
+<td></td>
+</tr>
+<tr>
+<td class="field"><dl><dt>media_url</dt></dl></td>
+<td>The URL of any associated media, e.g an image</td>
+<td></td>
 </tr>
 </table>
 
@@ -99,71 +166,6 @@ The numbers represent the HTTP status code returned for each error type:
         </request_update>
     </service_request_updates>
 
-### Optional arguments
-
-<table class="spec-table arguments-table">
-<tr>
-<th>Field Name</th>
-<th class="spec-description">Description</th>
-<th class="spec-requirements"> Notes &amp; Requirements</th>
-</tr>
-<tr>
-<td class="field"><dl><dt>start_date</dt></dl></td>
-<td>Earliest update to include in returned results</td>
-<td>In W3 format</td>
-</tr>
-<tr>
-<td class="field"><dl><dt>end_date</dt></dl></td>
-<td>Latest update to include in returned results</td>
-<td>In W3 format</td>
-</tr>
-</table>
-
-### Response
-
-<table class="spec-table">
-<tr>
-<th>Field Name</th>
-<th class="spec-description">Description</th>
-<th class="spec-requirements"> Notes &amp; Requirements</th>
-</tr>
-<tr>
-<th colspan="3" class="response-container">service_request_updates ⇊</th>
-</tr>
-<tr>
-<th colspan="3" class="response-container">request_update ↴</th>
-</tr>
-<tr>
-<td class="field"><dl><dt> update_id</dt></dl></td>
-<td>The ID of the service request update.</td>
-<td></td>
-</tr>
-<tr>
-<td class="field"><dl><dt> service_request_id</dt></dl></td>
-<td>The ID of the service request that the update is for.</td>
-<td></td>
-</tr>
-<tr>
-<td class="field"><dl><dt> status</dt></dl></td>
-<td>The status of the service request after the update.</td>
-<td>Possible values: OPEN, CLOSED</td>
-</tr>
-<tr>
-<td class="field"><dl><dt>updated_datetime</dt></dl></td>
-<td>The datetime of the update.</td>
-<td>In W3 format</td>
-</tr>
-<tr>
-<td class="field"><dl><dt>description</dt></dl></td>
-<td>The text of the update.</td>
-<td></td>
-</tr>
-<tr>
-<td class="field"><dl><dt>media_url</dt></dl></td>
-<td>The URL of any associated media, e.g an image</td>
-<td></td>
-</tr>
-</table>
 
 ## POST Service Request Update
 
@@ -182,7 +184,7 @@ The numbers represent the HTTP status code returned for each error type:
 </tr>
 <tr>
 <th scope="row">Formats</th>
-<td>XML (JSON available if denoted by <a href="/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
+<td>XML (JSON available if denoted by <a href="http://wiki.open311.org/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
 </tr>
 <tr>
 <th scope="row">HTTP Method</th>
@@ -283,10 +285,10 @@ The numbers represent the HTTP status code returned for each error type:
 <th class="spec-requirements"> Notes &amp; Requirements</th>
 </tr>
 <tr>
-<th colspan="3" class="response-container">service_request_updates ⇊</th>
+<th colspan="3" align="left" class="response-container">service_request_updates ⇊</th>
 </tr>
 <tr>
-<th colspan="3" class="response-container">request_update ↴</th>
+<th colspan="3" align="left" class="response-container">request_update ↴</th>
 </tr>
 <tr>
 <td class="field"><dl><dt>update_id</dt></dl></td>
@@ -303,3 +305,20 @@ The numbers represent the HTTP status code returned for each error type:
 * 404 - service_request_id not found ( specify in error message )
 * 400 - jurisdiction_id was not provided
 * 400 - General service error
+
+### Example Request
+
+    POST /v2.1/servicerequestupdates.xml
+    HOST api.city.gov
+    Content-Tpe: application/x-www-form-urlencoded; charset=utf-8
+
+    api_key=xyz&jurisdiction_id=city.gov&update_id=13456&service_request_id=1934&status=OPEN&description=The+pothole+has+got+much+larger&updated_datetime=2010-04-14T10:33:11-01:00&email=user%40example.com&last_name=User&first_name=A
+
+### Example Reponse
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <service_request_updates>
+        <request_update>
+            <update_id>392732</update_id>
+        </request_update>
+    </service_request_updates>
