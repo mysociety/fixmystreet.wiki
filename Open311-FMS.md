@@ -1,4 +1,3 @@
-
 **NB**: this page is currently a work in progress.
 
 There will be a blog post along short to explain the full context for this but the brief version is that while Open311 does a lot of the things that FixMyStreet requires it's lacking in a few places. This is a proposal to fill those holes.
@@ -110,13 +109,13 @@ The numbers represent the HTTP status code returned for each error type:
 </tr>
 <tr>
 <td class="field"><dl><dt>start_date</dt></dl></td>
-<td></td>
-<td>Earliest update to include in returned results, in W3C format</td>
+<td>Earliest update to include in returned results</td>
+<td>In W3 format</td>
 </tr>
 <tr>
 <td class="field"><dl><dt>end_date</dt></dl></td>
-<td></td>
-<td>Latest update to include in returned results, in W3C format</td>
+<td>Latest update to include in returned results</td>
+<td>In W3 format</td>
 </tr>
 </table>
 
@@ -152,7 +151,7 @@ The numbers represent the HTTP status code returned for each error type:
 <tr>
 <td class="field"><dl><dt>updated_datetime</dt></dl></td>
 <td>The datetime of the update.</td>
-<td>In W3C format</td>
+<td>In W3 format</td>
 </tr>
 <tr>
 <td class="field"><dl><dt>description</dt></dl></td>
@@ -221,7 +220,7 @@ The numbers represent the HTTP status code returned for each error type:
 <tr>
 <td class="field"><dl><dt>updated_datetime</dt></dl></td>
 <td>The date and time of the update</td>
-<td>In W3C format</td>
+<td>In W3 format</td>
 </tr>
 <tr>
 <td class="field"><dl><dt>status</dt></dl></td>
