@@ -20,6 +20,7 @@ order to protect users data.
 This means that the following methods should now always use HTTPS:
 
 * POST Service Request
+* POST Service Request Updates
 
 This is not required for GET requests as it is assumed that the
 information contained in those is public information.
@@ -247,11 +248,6 @@ The numbers represent the HTTP status code returned for each error type:
 <tr>
 <td class="field"><dl><dt>description</dt></dl></td>
 <td>The message associated with the update</td>
-<td></td>
-</tr>
-<tr>
-<td class="field"><dl><dt>email</dt></dl></td>
-<td>The email address of the person making the update</td>
 <td></td>
 </tr>
 </table>
