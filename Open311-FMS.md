@@ -261,6 +261,11 @@ The numbers represent the HTTP status code returned for each error type:
 <th class="spec-requirements"> Notes &amp; Requirements</th>
 </tr>
 <tr>
+<td class="field"><dl><dt>email</dt></dl></td>
+<td>The email address of the person leaving the update</td>
+<td></td>
+</tr>
+<tr>
 <td class="field"><dl><dt>last_name</dt></dl></td>
 <td>The last name of the person leaving the update</td>
 <td></td>
