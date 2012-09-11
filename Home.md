@@ -4,7 +4,7 @@
 
 * For what we're currently thinking about Open311, see our work-in-progress [Open311-FMS specification](wiki/Open311-FMS---Proposed-differences-to-Open311)
 
-* We also run a blog about building sites like this at [diy.mysociety.org](http://diy.mysociety.org)
+* We also run a blog about building sites _like_ fixmystreet at [diy.mysociety.org](http://diy.mysociety.org)
 
 
 ***
