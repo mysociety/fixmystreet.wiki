@@ -191,11 +191,11 @@ The numbers represent the HTTP status code returned for each error type:
 </tr>
 <tr>
 <th scope="row">URL</th>
-<td> https://[API endpoint]/servicerequestupdate.[format]</td>
+<td> https://[API endpoint]/servicerequestupdates.[format]</td>
 </tr>
 <tr>
 <th scope="row">Sample URL</th>
-<td>https://api.city.gov/dev/v2/servicerequestupdate.xml</td>
+<td>https://api.city.gov/dev/v2/servicerequestupdates.xml</td>
 </tr>
 <tr>
 <th scope="row">Formats</th>
