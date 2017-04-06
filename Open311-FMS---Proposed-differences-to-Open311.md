@@ -116,7 +116,8 @@ information contained in those is public information.
 <tr>
 <td class="field"><dl><dt> status</dt></dl></td>
 <td>The status of the service request after the update.</td>
-<td>Possible values: OPEN, CLOSED</td>
+<td>Possible values: OPEN, CLOSED
+(though see <a href="Open311-FMS-Additional-states">our extension</a>)</td>
 </tr>
 <tr>
 <td class="field"><dl><dt>updated_datetime</dt></dl></td>
@@ -242,7 +243,8 @@ The numbers represent the HTTP status code returned for each error type:
 <tr>
 <td class="field"><dl><dt>status</dt></dl></td>
 <td>The status of the service request after the update</td>
-<td>Possible values: OPEN or CLOSED</td>
+<td>Possible values: OPEN or CLOSED
+(though see <a href="Open311-FMS-Additional-states">our extension</a>)</td>
 </tr>
 <tr>
 <td class="field"><dl><dt>description</dt></dl></td>
