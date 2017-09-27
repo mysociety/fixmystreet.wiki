@@ -1600,11 +1600,13 @@ The numbers represent the HTTP status code returned for each error type:
 <th class="spec-requirements"> Notes &amp; Requirements</th>
 </tr>
 <tr>
-<td class="field">
-<dl><dt>email
-</dt></dl>
-</td>
+<td class="field"><dl><dt>email</dt></dl></td>
 <td> The email address of the person submitting the update</td>
+<td> </td>
+</tr>
+<tr>
+<td class="field"><dl><dt>phone</dt></dl></td>
+<td> The phone number of the person submitting the update</td>
 <td> </td>
 </tr>
 <tr>
