@@ -2,8 +2,6 @@ This page details the full spec for Open311 GeoReport with mySociety's proposed
 extentions. The standard Open311 GeoReport specification is available on
 the [Open311 wiki]((http://wiki.open311.org/GeoReport_v2).
 
-Note that this is a proposal at the moment so should considered subject
-to change.
 
 ## Service Discovery
 
