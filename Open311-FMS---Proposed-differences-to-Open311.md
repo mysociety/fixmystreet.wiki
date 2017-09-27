@@ -267,6 +267,11 @@ The numbers represent the HTTP status code returned for each error type:
 <td></td>
 </tr>
 <tr>
+<td class="field"><dl><dt>phone</dt></dl></td>
+<td>The phone number of the person leaving the update</td>
+<td></td>
+</tr>
+<tr>
 <td class="field"><dl><dt>last_name</dt></dl></td>
 <td>The last name of the person leaving the update</td>
 <td></td>
