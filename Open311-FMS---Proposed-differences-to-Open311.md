@@ -1,6 +1,4 @@
-**NB**: this page is currently a work in progress.
-
-There will be a blog post along shortly to explain the full context for this but the brief version is that while Open311 does a lot of the things that FixMyStreet requires it's lacking in a few places. This is a proposal to fill those holes.
+Open311 does a lot of the things that FixMyStreet requires but it's lacking in a few places. This is a proposal to fill those holes.
 
 This page should be read in conjuction with the [Open311 specification](http://wiki.open311.org/GeoReport_v2).
 
@@ -297,6 +295,10 @@ The numbers represent the HTTP status code returned for each error type:
 <td></td>
 </tr>
 </table>
+
+One user of this extension is slightly custom: It uses `update_id_ext` for the update ID,
+and adds `service_request_id_ext` (this end's report ID), `public_anonymity_required`
+(did the user ask for anonymity), and `email_alerts_requested` (did they ask to be alerted).
 
 ### Response
 
