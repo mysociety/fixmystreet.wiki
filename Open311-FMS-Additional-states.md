@@ -3,7 +3,7 @@ If an Open311 server can handle it, FixMyStreet can send/receive additional stat
 | Status from Open311 server | State changed to on FixMyStreet |
 -------------|--------
 OPEN | "open"
-CLOSED | "fixed"
+CLOSED | "closed"
 FIXED | "fixed"
 INVESTIGATING | "investigating"
 ACTION_SCHEDULED | "action scheduled"
