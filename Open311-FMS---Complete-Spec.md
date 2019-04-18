@@ -1,6 +1,6 @@
 This page details the full spec for Open311 GeoReport with mySociety's proposed
 extentions. The standard Open311 GeoReport specification is available on
-the [Open311 wiki]((http://wiki.open311.org/GeoReport_v2).
+the [Open311 wiki](http://wiki.open311.org/GeoReport_v2).
 
 
 ## Service Discovery
@@ -23,9 +23,10 @@ UTF-8 is required everywhere.
 
 All text returned by the service, whether in XML, JSON, or any other text-based content-type, MUST be encoded as UTF-8. Appropriate HTTP headers must be set, and the root element must be preceded with the XML declaration including the `encoding="UTF-8"` attribute. All text received by the service from the client will be assumed to be UTF-8 and must be decoded accordingly. Examples of the HTTP content-type headers for each format are shown below under Format Support.
 
-## Format Support
 
-XML is a required format, but JSON can be provided at the discretion of the API provider. The output formats supported by the provider are indicated through the Service Discovery formats field for the API endpoint being used. The client can specify the desired format by appending the format name to the resource. For example a GET request to `/services.xml` for text/xml output from the services resource and `/services/01.json` for `application/json` (RFC 4627) output for a specific service definition.
+## Format Support
+
+XML is a required format, but JSON can be provided at the discretion of the API provider. The output formats supported by the provider are indicated through the Service Discovery formats field for the API endpoint being used. The client can specify the desired format by appending the format name to the resource. For example a GET request to `/services.xml` for `text/xml` output from the services resource and `/services/01.json` for `application/json` (RFC 4627) output for a specific service definition.
 
 The HTTP content-type headers should look like this for each format:
 
@@ -36,11 +37,11 @@ The HTTP content-type headers should look like this for each format:
 
 ## XML Support
 
-XML for the API should be kContent-Type: text/xml`. The XML output currently defined is schemaless and without a namespace declaration. For now, extending the output with additional namespaces should be done at your own risk. To guarantee that all clients can support the XML output, it is recommended that you adhere to the specification strictly and do not include foreign tags or namespaces. It is also assumed that the default namespace is not specified, but if it must be specified, the XMLNS URI is the URL of the specification: http://wiki.open311.org/GeoReport_v2
+XML for the API should be `Content-Type: text/xml`. The XML output currently defined is schemaless and without a namespace declaration. For now, extending the output with additional namespaces should be done at your own risk. To guarantee that all clients can support the XML output, it is recommended that you adhere to the specification strictly and do not include foreign tags or namespaces. It is also assumed that the default namespace is not specified, but if it must be specified, the XMLNS URI is the URL of the specification: http://wiki.open311.org/GeoReport_v2
 
 ## JSON Support
 
-JSON for the API should be Content-Type: application/json. JSON support is based on a programmatic mapping of the XML format using the Spark Convention. This means that if you have an XML file, you can easily generate the JSON version with XSL. This can be done using a server side XSLT.
+JSON for the API should be Content-Type: `application/json`. JSON support is based on a programmatic mapping of the XML format using the Spark Convention. This means that if you have an XML file, you can easily generate the JSON version with XSL. This can be done using a server side XSLT.
 
 ## Security
 
