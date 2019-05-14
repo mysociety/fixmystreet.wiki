@@ -1,7 +1,8 @@
 This page details the full spec for Open311 GeoReport with mySociety's proposed
-extentions. The standard Open311 GeoReport specification is available on
+updating extention. The standard Open311 GeoReport specification is available on
 the [Open311 wiki](http://wiki.open311.org/GeoReport_v2).
 
+Please also see/consider https://github.com/mysociety/fixmystreet/wiki/Open311-FMS-Additional-states for extending beyond "open" and "closed" states.
 
 ## Service Discovery
 
