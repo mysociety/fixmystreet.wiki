@@ -1,12 +1,14 @@
 Open311 does a lot of the things that FixMyStreet requires but it's lacking in a few places. This is a proposal to fill those holes.
 
-This page should be read in conjuction with the [Open311 specification](http://wiki.open311.org/GeoReport_v2).
+This page should be read in conjunction with the [Open311 specification](http://wiki.open311.org/GeoReport_v2).
 
-The changes to Open311 in this document are as follows:
+The changes to Open311 in this document and wiki are as follows:
 
 * All POSTs should be over HTTPS
 * Add a GET Service Request Updates
 * Add a POST Service Request Update
+* [Additional states](Open311-FMS-Additional-states)
+* [Additional automated field on attributes](Open311-FMS-Service-Definition-additions)
 
 # POSTs over HTTPS
 
