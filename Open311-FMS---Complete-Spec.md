@@ -1,5 +1,5 @@
 This page details the full spec for Open311 GeoReport with mySociety's proposed
-updating extention. The standard Open311 GeoReport specification is available on
+extensions. The standard Open311 GeoReport specification is available on
 the [Open311 wiki](http://wiki.open311.org/GeoReport_v2).
 
 Please also see/consider https://github.com/mysociety/fixmystreet/wiki/Open311-FMS-Additional-states for extending beyond "open" and "closed" states.
@@ -371,6 +371,17 @@ The numbers represent the HTTP status code returned for each error type:
 </td>
 <td> The sort order that the attributes will be presented to the user. 1 is shown first in the list.  </td>
 <td> Any positive integer not used for other attributes in the same service_code </td>
+</tr>
+<tr>
+<td class="field">
+<dl><dt> automated
+</dt></dl>
+</td>
+<td> <ul><li> Blank or missing means this is treated as a normal attribute</li>
+<li><span class="strict-value">hidden_field</span> means that this attribute will be a hidden field
+</li><li> <span class="strict-value">server_set</span> means that this attribute will not be used for user input, but must be handled by the Open311 submitting server
+</li></ul>  </td>
+<td> See <a href="https://github.com/mysociety/fixmystreet/wiki/Open311-FMS-Service-Definition-additions">Open311-FMS-Service-Definition-additions</a> for more information </td>
 </tr>
 <tr>
 <td class="field">
