@@ -26,6 +26,8 @@ information contained in those is public information.
 
 # Get Service Request Updates
 
+FixMyStreet can also receive updates POSTed to it; the same format as would be returned below, posted as if we were the Open311 server receiving an update.
+
 <table class="method-table">
 <tr>
 <th scope="row"> Purpose
