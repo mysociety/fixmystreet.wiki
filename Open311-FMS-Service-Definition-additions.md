@@ -1,3 +1,13 @@
+## Special keywords
+
+If `private` is included in the keywords of a particular service returned by the GET Service List call, then it will be marked as `non_public` on FixMyStreet, which means reports made in that category will be automatically hidden from anyone except the reporter and staff.
+
+## `groups`
+
+FixMyStreet can also handle an Open311 service that, for a GET Service List call response, includes multiple groups for a particular service by looking for a `groups` element containing one or more `group` elements.
+
+## `automated`
+
 FixMyStreet can handle an additional optional field to any `attribute` returned by a GET Service Definition call.
 This additional field can be either blank, or set to `server_set` or `hidden_field`.
 
