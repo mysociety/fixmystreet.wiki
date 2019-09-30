@@ -8,7 +8,7 @@ The changes to Open311 in this document and wiki are as follows:
 * Add a GET Service Request Updates
 * Add a POST Service Request Update
 * [Additional states](Open311-FMS-Additional-states)
-* [Additional automated field on attributes](Open311-FMS-Service-Definition-additions)
+* [Additional fields on service list and definitions](Open311-FMS-Service-Definition-additions)
 
 # POSTs over HTTPS
 
