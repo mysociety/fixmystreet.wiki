@@ -67,7 +67,6 @@ This example adds a `site_code` hidden field which could then, for example, be p
       <automated>hidden_field</automated>
       <code>site_code</code>
       <datatype>string</datatype>
-      <datatype_description></datatype_description>
       <description>Site code</description>
       <order>1</order>
       <required>false</required>
@@ -106,29 +105,25 @@ With the below service definition in place, FixMyStreet would automatically incl
       <automated>server_set</automated>
       <code>fixmystreet_id</code>
       <datatype>string</datatype>
-      <datatype_description />
       <description>FixMyStreet ID</description>
-      <order>1</order>
       <required>true</required>
       <variable>false</variable>
     </attribute>
     <attribute>
+      <automated>server_set</automated>
       <code>easting</code>
       <datatype>number</datatype>
-      <datatype_description />
       <description>Easting</description>
-      <order>0</order>
       <required>false</required>
-      <variable>true</variable>
+      <variable>false</variable>
     </attribute>
     <attribute>
+      <automated>server_set</automated>
       <code>northing</code>
       <datatype>number</datatype>
-      <datatype_description />
       <description>Northing</description>
-      <order>0</order>
       <required>false</required>
-      <variable>true</variable>
+      <variable>false</variable>
     </attribute>
   </attributes>
 </service_definition>
