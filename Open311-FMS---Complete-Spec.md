@@ -150,7 +150,7 @@ As a means to allow this API to distinguish multiple jurisdictions within one AP
 <dl><dt> metadata
 </dt></dl>
 </td>
-<td> Determines whether there are additional form fields for this service type.  <ul><li> <span class="strict-value">true</span>: This service request type requires additional metadata so the client will need to make a call to the <a href="#GET_Service_Definition">Service Definition</a> method. 
+<td> Determines whether there are additional form fields for this service type.  <ul><li> <span class="strict-value">true</span>: This service request type requires additional metadata so the client will need to make a call to the <a href="#get-service-definition">Service Definition</a> method. 
 </li><li> <span class="strict-value">false</span>: No additional information is required and a call to the <a href="#GET_Service_Definition">Service Definition</a> method is not needed.
 </li></ul>
 </td>
