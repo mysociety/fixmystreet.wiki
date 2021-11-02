@@ -1375,7 +1375,7 @@ The numbers represent the HTTP status code returned for each error type:
     </service_requests>
 
 
-# Get Service Request Updates
+# GET Service Request Updates
 
 <table class="method-table">
 <tr>
