@@ -1703,7 +1703,7 @@ The numbers represent the HTTP status code returned for each error type:
         </request_update>
     </service_request_updates>
 
-### GET update_id from a token
+## GET update_id from a token
 
 <table class="method-table">
 <tr>
