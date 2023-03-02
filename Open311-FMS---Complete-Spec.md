@@ -628,7 +628,7 @@ The numbers represent the HTTP status code returned for each error type:
 </dt></dl>
 </td>
 <td> A URL to media associated with the request, eg an image.  </td>
-<td> A convention for parsing media from this URL has yet to be established, so currently it will be done on a case by case basis much like Twitter.com does. For example, if a jurisdiction accepts photos submitted via Twitpic.com, then clients can parse the page at the Twitpic URL for the image given the conventions of Twitpic.com. This could also be a URL to a media RSS feed where the clients can parse for media in a more structured way.  </td>
+<td> If the endpoint supports it, this parameter can be supplied multiple times. </td>
 </tr>
 </table>
 
