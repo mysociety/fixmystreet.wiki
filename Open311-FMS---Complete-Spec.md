@@ -46,7 +46,7 @@ JSON for the API should be Content-Type: `application/json`. JSON support is bas
 
 ## Security
 
-The use of HTTPS for POST methods is mandatory.
+The use of HTTPS is mandatory.
 
 # Definitions
 
