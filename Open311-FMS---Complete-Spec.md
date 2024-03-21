@@ -1,6 +1,6 @@
 This page details the full spec for Open311 GeoReport with mySociety's proposed
 extensions. The standard Open311 GeoReport specification is available on
-the [Open311 wiki](http://wiki.open311.org/GeoReport_v2).
+the [Open311 wiki](https://wiki.open311.org/GeoReport_v2).
 
 Please also see/consider https://github.com/mysociety/fixmystreet/wiki/Open311-FMS-Additional-states for extending beyond "open" and "closed" states.
 
@@ -38,7 +38,7 @@ The HTTP content-type headers should look like this for each format:
 
 ## XML Support
 
-XML for the API should be `Content-Type: text/xml`. The XML output currently defined is schemaless and without a namespace declaration. For now, extending the output with additional namespaces should be done at your own risk. To guarantee that all clients can support the XML output, it is recommended that you adhere to the specification strictly and do not include foreign tags or namespaces. It is also assumed that the default namespace is not specified, but if it must be specified, the XMLNS URI is the URL of the specification: http://wiki.open311.org/GeoReport_v2
+XML for the API should be `Content-Type: text/xml`. The XML output currently defined is schemaless and without a namespace declaration. For now, extending the output with additional namespaces should be done at your own risk. To guarantee that all clients can support the XML output, it is recommended that you adhere to the specification strictly and do not include foreign tags or namespaces. It is also assumed that the default namespace is not specified, but if it must be specified, the XMLNS URI is the URL of the specification: https://wiki.open311.org/GeoReport_v2
 
 ## JSON Support
 
@@ -539,7 +539,7 @@ The numbers represent the HTTP status code returned for each error type:
 <dl><dt>lat
 </dt></dl>
 </td>
-<td> Latitude using the <a href="http://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
+<td> Latitude using the <a href="https://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
 <td> <span class="strict-value">lat</span> &amp; <span class="strict-value">long</span> both need to be sent even though they are sent as two separate parameters. <span class="strict-value">lat</span> &amp; <span class="strict-value">long</span> are required if no <span class="strict-value">address_string</span> or <span class="strict-value">address_id</span> is provided.  </td>
 </tr>
 <tr>
@@ -547,7 +547,7 @@ The numbers represent the HTTP status code returned for each error type:
 <dl><dt>long
 </dt></dl>
 </td>
-<td> Longitude using the <a href="http://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
+<td> Longitude using the <a href="https://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
 <td> <span class="strict-value">lat</span> &amp; <span class="strict-value">long</span> both need to be sent even though they are sent as two separate parameters. <span class="strict-value">lat</span> &amp; <span class="strict-value">long</span> are required if no <span class="strict-value">address_string</span> or <span class="strict-value">address_id</span> is provided.  </td>
 </tr>
 <tr>
@@ -1049,7 +1049,7 @@ The numbers represent the HTTP status code returned for each error type:
 <dl><dt> lat
 </dt></dl>
 </td>
-<td> latitude using the <a href="http://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
+<td> latitude using the <a href="https://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
 <td> </td>
 </tr>
 <tr>
@@ -1057,7 +1057,7 @@ The numbers represent the HTTP status code returned for each error type:
 <dl><dt> long
 </dt></dl>
 </td>
-<td> longitude using the <a href="http://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
+<td> longitude using the <a href="https://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
 <td> </td>
 </tr>
 <tr>
@@ -1104,7 +1104,7 @@ The numbers represent the HTTP status code returned for each error type:
         <zipcode>94122</zipcode>
         <lat>37.762221815</lat>
         <long>-122.4651145</long>
-        <media_url>http://city.gov.s3.amazonaws.com/requests/media/638344.jpg </media_url>
+        <media_url>https://city.gov.s3.example.com/requests/media/638344.jpg </media_url>
       </request>
       <request>
         <service_request_id>638349</service_request_id>
@@ -1123,7 +1123,7 @@ The numbers represent the HTTP status code returned for each error type:
         <zipcode>94122</zipcode>
         <lat>37.762221815</lat>
         <long>-122.4651145</long>
-        <media_url>http://city.gov.s3.amazonaws.com/requests/media/638349.jpg </media_url>
+        <media_url>https://city.gov.s3.example.com/requests/media/638349.jpg </media_url>
       </request>
     </service_requests>
 
@@ -1320,7 +1320,7 @@ None
 <dl><dt> lat
 </dt></dl>
 </td>
-<td> latitude using the <a href="http://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
+<td> latitude using the <a href="https://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
 <td> </td>
 </tr>
 <tr>
@@ -1328,7 +1328,7 @@ None
 <dl><dt> long
 </dt></dl>
 </td>
-<td> longitude using the <a href="http://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
+<td> longitude using the <a href="https://en.wikipedia.org/wiki/World_Geodetic_System" class="external text" rel="nofollow">(WGS84)</a> projection.  </td>
 <td> </td>
 </tr>
 <tr>
@@ -1370,7 +1370,7 @@ The numbers represent the HTTP status code returned for each error type:
         <zipcode>94122</zipcode>
         <lat>37.762221815</lat>
         <long>-122.4651145</long>
-        <media_url>http://city.gov.s3.amazonaws.com/requests/media/638344.jpg </media_url>
+        <media_url>https://city.gov.s3.example.com/requests/media/638344.jpg </media_url>
       </request>
     </service_requests>
 
@@ -1384,15 +1384,15 @@ The numbers represent the HTTP status code returned for each error type:
 </td></tr>
 <tr>
 <th scope="row">URL</th>
-<td> http://[API endpoint]/servicerequestupdates.[format]</td>
+<td> https://[API endpoint]/servicerequestupdates.[format]</td>
 </tr>
 <tr>
 <th scope="row">Sample URL</th>
-<td>http://api.city.gov/dev/v2.1/servicerequestupdates?start_date=2010-05-24T00:00:00Z&amp;end_date=2010-06-24T00:00:00Z&amp;jurisdiction_id=city.gov</td>
+<td>https://api.city.example.com/dev/v2.1/servicerequestupdates?start_date=2010-05-24T00:00:00Z&amp;end_date=2010-06-24T00:00:00Z&amp;jurisdiction_id=city.gov</td>
 </tr>
 <tr>
 <th scope="row">Formats</th>
-<td>XML (JSON available if denoted by <a href="http://wiki.open311.org/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
+<td>XML (JSON available if denoted by <a href="https://wiki.open311.org/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
 </tr>
 <tr>
 <th scope="row">HTTP Method</th>
@@ -1550,7 +1550,7 @@ The numbers represent the HTTP status code returned for each error type:
 </tr>
 <tr>
 <th scope="row">Formats</th>
-<td>XML (JSON available if denoted by <a href="http://wiki.open311.org/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
+<td>XML (JSON available if denoted by <a href="https://wiki.open311.org/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
 </tr>
 <tr>
 <th scope="row">HTTP Method</th>
