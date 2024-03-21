@@ -1,6 +1,6 @@
 Open311 does a lot of the things that FixMyStreet requires but it's lacking in a few places. This is a proposal to fill those holes.
 
-This page should be read in conjunction with the [Open311 specification](http://wiki.open311.org/GeoReport_v2).
+This page should be read in conjunction with the [Open311 specification](https://wiki.open311.org/GeoReport_v2).
 
 The changes to Open311 in this document and wiki are as follows:
 
@@ -35,15 +35,15 @@ FixMyStreet can also receive updates POSTed to it; the same format as would be r
 </td></tr>
 <tr>
 <th scope="row">URL</th>
-<td> http://[API endpoint]/servicerequestupdates.[format]</td>
+<td> https://[API endpoint]/servicerequestupdates.[format]</td>
 </tr>
 <tr>
 <th scope="row">Sample URL</th>
-<td>http://api.city.gov/dev/v2.1/servicerequestupdates?start_date=2010-05-24T00:00:00Z&amp;end_date=2010-06-24T00:00:00Z&amp;jurisdiction_id=city.gov</td>
+<td>https://api.city.example.com/dev/v2.1/servicerequestupdates?start_date=2010-05-24T00:00:00Z&amp;end_date=2010-06-24T00:00:00Z&amp;jurisdiction_id=city.gov</td>
 </tr>
 <tr>
 <th scope="row">Formats</th>
-<td>XML (JSON available if denoted by <a href="http://wiki.open311.org/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
+<td>XML (JSON available if denoted by <a href="https://wiki.open311.org/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
 </tr>
 <tr>
 <th scope="row">HTTP Method</th>
@@ -202,7 +202,7 @@ The numbers represent the HTTP status code returned for each error type:
 </tr>
 <tr>
 <th scope="row">Formats</th>
-<td>XML (JSON available if denoted by <a href="http://wiki.open311.org/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
+<td>XML (JSON available if denoted by <a href="https://wiki.open311.org/Service_Discovery" title="Service Discovery">Service Discovery</a>)</td>
 </tr>
 <tr>
 <th scope="row">HTTP Method</th>
