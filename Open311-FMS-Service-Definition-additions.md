@@ -20,6 +20,8 @@ If `private` is included in the keywords of a particular service returned by the
 </services>
 ```
 
+If `staff` is included in the keywords of a particular service, then it will be marked as a staff-only category on FixMyStreet, which means that during reporting that category will only be shown as an option to staff.
+
 ## Service with multiple groups
 
 FixMyStreet can also handle an Open311 service that, for a GET Service List call response, includes multiple groups for a particular service by looking for a `groups` element containing one or more `group` elements.
