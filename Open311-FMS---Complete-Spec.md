@@ -4,6 +4,9 @@ the [Open311 wiki](https://wiki.open311.org/GeoReport_v2).
 
 Please also see/consider https://github.com/mysociety/fixmystreet/wiki/Open311-FMS-Additional-states for extending beyond "open" and "closed" states.
 
+An OpenAPI/Swagger version of this document can be found at
+https://pages.mysociety.org/fixmystreet.com/open311-openapi/
+
 ## Service Discovery
 
 GeoReport v2 and subsequent Open311 APIs are also required to have a standard service discovery file associated with them to provide routing between versions and types of APIs. See the Service Discovery page for details of the specification.
