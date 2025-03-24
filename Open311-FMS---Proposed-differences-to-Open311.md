@@ -4,25 +4,15 @@ This page should be read in conjunction with the [Open311 specification](https:/
 
 The changes to Open311 in this document and wiki are as follows:
 
-* All POSTs should be over HTTPS
+* All requests should be over HTTPS
 * Add a GET Service Request Updates
 * Add a POST Service Request Update
 * [Additional states](Open311-FMS-Additional-states)
 * [Additional fields on service list and definitions](Open311-FMS-Service-Definition-additions)
 
-# POSTs over HTTPS
+# Requests over HTTPS
 
-Because the POST requests usually pass at least some sensitive user
-details such as email address of phone number these should use HTTPS in
-order to protect users data.
-
-This means that the following methods should now always use HTTPS:
-
-* POST Service Request
-* POST Service Request Updates
-
-This is not required for GET requests as it is assumed that the
-information contained in those is public information.
+For privacy and security reasons, all requests must use HTTPS.
 
 # Get Service Request Updates
 
