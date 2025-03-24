@@ -153,7 +153,7 @@ As a means to allow this API to distinguish multiple jurisdictions within one AP
 <dl><dt> metadata
 </dt></dl>
 </td>
-<td> Determines whether there are additional form fields for this service type.  <ul><li> <span class="strict-value">true</span>: This service request type requires additional metadata so the client will need to make a call to the <a href="#get-service-definition">Service Definition</a> method. 
+<td> Determines whether there are additional form fields for this service type.  <ul><li> <span class="strict-value">true</span>: This service request type requires additional metadata so the client will need to make a call to the <a href="#get-service-definition">Service Definition</a> method.
 </li><li> <span class="strict-value">false</span>: No additional information is required and a call to the <a href="#get-service-definition">Service Definition</a> method is not needed.
 </li></ul>
 </td>
@@ -164,8 +164,8 @@ As a means to allow this API to distinguish multiple jurisdictions within one AP
 <dl><dt> type
 </dt></dl>
 </td>
-<td> <ul><li> <span class="strict-value">realtime</span>: The service request ID will be returned immediately after the service request is submitted. 
-</li><li> <span class="strict-value">batch</span>: A token will be returned immediately after the service request is submitted. This token can then be later used to return the service request ID. 
+<td> <ul><li> <span class="strict-value">realtime</span>: The service request ID will be returned immediately after the service request is submitted.
+</li><li> <span class="strict-value">batch</span>: A token will be returned immediately after the service request is submitted. This token can then be later used to return the service request ID.
 </li><li> <span class="strict-value">blackbox</span>: No service request ID will be returned after the service request is submitted
 </li></ul>
 </td>
@@ -195,7 +195,7 @@ The numbers represent the HTTP status code returned for each error type:
 
 * 404 - jurisdiction_id provided was not found (specify in error response)
 * 400 - jurisdiction_id was not provided (specify in error response)
-* 400 - General service error  (Anything that fails during service list processing. The client will need to notify us) 
+* 400 - General service error  (Anything that fails during service list processing. The client will need to notify us)
 
 ### Example response
 
@@ -424,21 +424,21 @@ The numbers represent the HTTP status code returned for each error type:
 
 *  404 - service_code or jurisdiction_id provided were not found (specify in error response)
 *  400 - service_code or jurisdiction_id was not provided (specify in error response)
-*  400 - General service error  (Anything that fails during service list processing. The client will need to notify us) 
+*  400 - General service error  (Anything that fails during service list processing. The client will need to notify us)
 
 ### Example response
 
     <?xml version="1.0" encoding="utf-8"?>
     <service_definition>
-      <service_code>DMV66</service_code>	
+      <service_code>DMV66</service_code>
       <attributes>
         <attribute>
           <variable>true</variable>
           <code>WHISHETN</code>
           <datatype>singlevaluelist</datatype>
           <required>true</required>
-          <datatype_description></datatype_description>		
-          <order>1</order>	
+          <datatype_description></datatype_description>
+          <order>1</order>
           <description>What is the ticket/tag/DL number?</description>
           <values>
             <value>
@@ -689,7 +689,7 @@ The numbers represent the HTTP status code returned for each error type:
 
 *  404 - service_code or jurisdiction_id was not found (specified in error response)
 *  400 - service_code or jurisdiction_id was not provided (specified in error response)
-*  400 - General Service Error (Any failure during create request processing, eg CRM is down. Client will need to notify us) 
+*  400 - General Service Error (Any failure during create request processing, eg CRM is down. Client will need to notify us)
 
 ### Example Request
 
@@ -945,7 +945,7 @@ The numbers represent the HTTP status code returned for each error type:
 <dl><dt> status
 </dt></dl>
 </td>
-<td> The current status of the service request.  <ul><li> <span class="strict-value">open</span>: it has been reported. 
+<td> The current status of the service request.  <ul><li> <span class="strict-value">open</span>: it has been reported.
 </li><li> <span class="strict-value">closed</span>: it has been resolved.
 </li></ul>
 </td>
@@ -1216,7 +1216,7 @@ None
 <dl><dt> status
 </dt></dl>
 </td>
-<td> The current status of the service request.  <ul><li> <span class="strict-value">open</span>: it has been reported. 
+<td> The current status of the service request.  <ul><li> <span class="strict-value">open</span>: it has been reported.
 </li><li> <span class="strict-value">closed</span>: it has been resolved.
 </li></ul>
 </td>
@@ -1837,13 +1837,13 @@ The numbers represent the HTTP status code returned for each error type:
 
 ### Errors
 *  403 - Missing or Invalid API Key (specify in error message)
-*  400 - The URL request is invalid  or open311 service is not running or reachable. Client should notify us after checking URL 
+*  400 - The URL request is invalid  or open311 service is not running or reachable. Client should notify us after checking URL
 
 HTTP error codes are required, but the code in the response body shouldn't necessarily match the HTTP error code, so that more specific and unique error code identifiers can be used. The HTTP error codes should always be 404 for resources that don't exist, 403 for errors because of wrong or missing api_key and basically 400 for any other error where the request can not be fulfilled as expected. Multiple errors codes and descriptions can be returned in the body (the response is an array).
 
 Example:
 
-    HTTP/1.1 403 Forbidden 
+    HTTP/1.1 403 Forbidden
 
     <?xml version="1.0" encoding="utf-8"?>
     <errors>
