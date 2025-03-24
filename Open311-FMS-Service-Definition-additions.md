@@ -130,3 +130,69 @@ With the below service definition in place, FixMyStreet would automatically incl
   </attributes>
 </service_definition>
 ```
+
+### `disable_message`
+
+If providing a singlevaluelist or multivaluelist, a field `disable_message` can be added to a value. This is a string which will be shown to the user. If present, the string will be shown on selection of the option and the user will be unable to proceed with the report.
+
+<table>
+<tr>
+<th colspan="3" class="response-container" align="left"> value ↴ </th>
+</tr>
+<tr>
+<td class="field">
+<dl><dt> key
+</dt></dl>
+</td>
+<td> The unique identifier associated with an option for singlevaluelist or multivaluelist. This is analogous to the value attribute in an html option tag.  </td>
+<td> Required </td>
+</tr>
+<tr>
+<td class="field">
+<dl><dt> name
+</dt></dl>
+</td>
+<td> The human readable title of an option for singlevaluelist or multivaluelist. This is analogous to the innerhtml text node of an html option tag.  </td>
+<td> Required </td>
+</tr>
+<tr><tr>
+<td class="field">
+<dl><dt> disable_message
+</dt></dl>
+</td>
+<td> Human readable text explaining why a report can not be made if this option
+has been selected. If present, report can not be made on selecting this option  </td>
+<td> Optional </td>
+</tr>
+</table>
+
+#### Example
+
+```     <?xml version="1.0" encoding="utf-8"?>
+    <service_definition>
+      <service_code>DMV66</service_code>
+      <attributes>
+        <attribute>
+          <variable>true</variable>
+          <code>WHISHETN</code>
+          <datatype>singlevaluelist</datatype>
+          <required>true</required>
+          <datatype_description></datatype_description>
+          <order>1</order>
+          <description>What is the ticket/tag/DL number?</description>
+          <values>
+            <value>
+              <key>123</key>
+              <name>Ford</name>
+            </value>
+            <value>
+              <key>124</key>
+              <name>Chrysler</name>
+              <disable_message>We do not have records for Chrysler cars</disable_message>
+            </value>
+          </values>
+        </attribute>
+      </attributes>
+    </service_definition>
+```
+
