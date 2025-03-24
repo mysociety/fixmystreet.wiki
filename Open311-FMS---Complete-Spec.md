@@ -416,6 +416,15 @@ The numbers represent the HTTP status code returned for each error type:
 <td> The human readable title of an option for singlevaluelist or multivaluelist. This is analogous to the innerhtml text node of an html option tag.  </td>
 <td> </td>
 </tr>
+<tr>
+<td class="field">
+<dl><dt> disable_message
+</dt></dl>
+</td>
+<td> Human readable text explaining why a report can not be made if this option
+has been selected. If present, report can not be made on selecting this option  </td>
+<td> Optional </td>
+</tr>
 </table>
 
 ### Possible Errors
@@ -448,9 +457,10 @@ The numbers represent the HTTP status code returned for each error type:
             <value>
               <key>124</key>
               <name>Chrysler</name>
-            </value>			
+              <disable_message>We do not have records for Chrysler cars</disable_message>
+            </value>
           </values>
-        </attribute>	
+        </attribute>
       </attributes>
     </service_definition>
 
