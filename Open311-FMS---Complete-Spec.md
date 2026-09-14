@@ -391,7 +391,7 @@ The numbers represent the HTTP status code returned for each error type:
 <dl><dt> description
 </dt></dl>
 </td>
-<td> An description of the attribute field with instructions for the user to find and identify the requested information </td>
+<td> A description of the attribute field with instructions for the user to find and identify the requested information </td>
 <td> </td>
 </tr>
 <tr>
